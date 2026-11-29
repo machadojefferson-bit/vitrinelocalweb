@@ -3,595 +3,650 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vitrine Local Web — Presença Digital e Sites Profissionais</title>
-  <meta name="description" content="Vitrine Local Web: sites profissionais em até 48 horas, presença no Google Maps e atendimento direto via WhatsApp (66) 99611-8881." />
-
+  <title>Auauquemia | Clínica Veterinária e Pet Shop em Sinop - MT</title>
+  <meta name="description" content="Cuidado veterinário completo, banho e tosa, vacinas, exames e pet shop em Sinop-MT. Agende pelo WhatsApp na Clínica Veterinária Auauquemia." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Fontes Fraunces (títulos editoriais) e Inter (corpo do texto) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
   <script>
-    // Configuração da identidade visual da Vitrine Local Web
     tailwind.config = {
       theme: {
         extend: {
-          colors: {
-            creme: '#FAF7F2',
-            cremeCard: '#F3EEE4',
-            floresta: '#14532D',
-            florestaEscura: '#0E3B20',
-            acao: '#16A34A',
-            acaoHover: '#15803D',
-            pino: '#EA4335',
-            bordaAreia: '#E5DEC9'
-          },
           fontFamily: {
-            serif: ['Fraunces', 'Georgia', 'serif'],
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              blue: '#1E88C7',
+              blueDark: '#156A9E',
+              blueLight: '#E8F4FB',
+              orange: '#C95B2B',
+              orangeHover: '#B04A1E',
+              cream: '#FFF8F4',
+              dark: '#1E293B',
+            }
           }
         }
       }
-    };
+    }
   </script>
 </head>
-<body class="bg-creme text-floresta font-sans antialiased overflow-x-hidden">
+<body class="font-sans text-brand-dark bg-slate-50 antialiased selection:bg-brand-blue selection:text-white">
 
-  <!-- Cabeçalho Editorial -->
-  <header class="bg-creme border-b border-bordaAreia">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-4">
-      <!-- Marca com logomarca circular personalizada -->
-      <a href="#topo" class="flex items-center gap-3 group">
-        <span class="w-12 h-12 rounded-full overflow-hidden flex items-center justify-center shrink-0 bg-transparent">
-          <img
-            src="assets/Gemini_Generated_Image_qghqshqghqshqghq-removebg-preview.png"
-            alt="Logomarca Vitrine Local Web"
-            class="w-full h-full object-contain"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <span style="display:none;" class="w-full h-full rounded-full bg-floresta text-creme font-serif font-extrabold text-xs items-center justify-center">
-            VLW
-          </span>
-        </span>
-        <div class="leading-tight">
-          <span class="block font-serif font-extrabold text-lg sm:text-xl tracking-tight text-floresta">
-            Vitrine Local Web
-          </span>
-          <span class="block text-[11px] font-semibold uppercase tracking-[0.14em] text-floresta/70">
-            VITRINELOCALWEB.COM.BR
-          </span>
-        </div>
+  <!-- Cabeçalho (Navbar) -->
+  <header class="sticky top-0 z-40 bg-white border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <!-- Logotipo Oficial da Marca (SVG Vetorial Fiel) -->
+      <a href="#inicio" class="flex items-center group" aria-label="Auauquemia Clínica Veterinária">
+        <svg viewBox="0 0 560 135" class="h-12 sm:h-14 w-auto transition-transform group-hover:scale-[1.02]" role="img" aria-label="Logo Clínica Veterinária Auauquemia">
+          <defs>
+            <!-- Gradiente Azul 3D das letras -->
+            <linearGradient id="auauBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#299EE4"/>
+              <stop offset="55%" stop-color="#1E88C7"/>
+              <stop offset="100%" stop-color="#125D8C"/>
+            </linearGradient>
+            <!-- Gradiente Laranja do Gato Q -->
+            <linearGradient id="catOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F28522"/>
+              <stop offset="100%" stop-color="#D96218"/>
+            </linearGradient>
+            <!-- Padrão de listras tigradas para o Q -->
+            <pattern id="tigerStripes" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+              <rect width="12" height="12" fill="url(#catOrange)"/>
+              <path d="M0 3 Q6 1 12 3 L12 6 Q6 4 0 6 Z" fill="#2A180B" opacity="0.82"/>
+            </pattern>
+            <filter id="logoShadow" x="-5%" y="-5%" width="110%" height="115%">
+              <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#0F172A" flood-opacity="0.18"/>
+            </filter>
+          </defs>
+
+          <!-- MASCOTE ESQUERDA: Cachorrinho branco e preto -->
+          <g transform="translate(8, 12)">
+            <!-- Corpo e patinhas -->
+            <ellipse cx="44" cy="94" rx="18" ry="15" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+            <ellipse cx="52" cy="91" rx="6" ry="5" fill="#1E293B"/>
+            <!-- Patas dianteiras -->
+            <rect x="31" y="96" width="10" height="14" rx="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+            <rect x="45" y="96" width="10" height="14" rx="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+            <!-- Rabinho -->
+            <path d="M61 90 Q70 82 67 76" fill="none" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
+            <!-- Coleira vermelha -->
+            <path d="M32 80 Q44 85 56 80" fill="none" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+            <!-- Orelhas caídas -->
+            <path d="M22 44 C10 48 8 68 18 70 C24 71 26 60 26 52 Z" fill="#1E293B"/>
+            <path d="M66 42 C78 46 80 66 70 68 C64 69 62 58 62 50 Z" fill="#1E293B"/>
+            <!-- Cabeça -->
+            <ellipse cx="44" cy="56" rx="25" ry="23" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+            <!-- Mancha preta no olho esquerdo do observador (olho direito do cão) -->
+            <ellipse cx="33" cy="54" rx="11" ry="12" fill="#1E293B"/>
+            <!-- Olho esquerdo (com anel branco dentro da mancha) -->
+            <circle cx="33" cy="54" r="6.5" fill="#FFFFFF"/>
+            <circle cx="34.5" cy="54" r="3.5" fill="#1E293B"/>
+            <circle cx="35.5" cy="52.5" r="1.2" fill="#FFFFFF"/>
+            <!-- Olho direito piscando -->
+            <path d="M51 54 Q56 58 61 54" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Focinho e linguinha vermelha -->
+            <ellipse cx="45" cy="64" rx="4.5" ry="3.2" fill="#1E293B"/>
+            <path d="M40 69 Q45 73 50 69" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M37 69 C34 75 38 80 42 76 L43 70 Z" fill="#EF4444" stroke="#991B1B" stroke-width="1"/>
+          </g>
+
+          <!-- TEXTO SUPERIOR: Clínica Veterinária -->
+          <text x="382" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="16" fill="#1E293B" letter-spacing="-0.2">
+            Clínica Veterinária
+          </text>
+
+          <!-- LETREIRO CENTRAL: AUAU + GATO Q + UEMIA -->
+          <g filter="url(#logoShadow)">
+            <!-- AUAU -->
+            <text x="172" y="92" text-anchor="middle" font-family="'Fredoka', sans-serif" font-weight="700" font-size="47" fill="url(#auauBlue)" stroke="#124E78" stroke-width="1.4" letter-spacing="1">
+              AUAU
+            </text>
+
+            <!-- GATO TIGRADO FORMANDO A LETRA "Q" -->
+            <g transform="translate(277, 66)">
+              <!-- Orelhas pontudas do gato -->
+              <polygon points="-28,-22 -24,-44 -10,-30" fill="url(#tigerStripes)" stroke="#5C2D0C" stroke-width="1.5" stroke-linejoin="round"/>
+              <polygon points="28,-22 24,-44 10,-30" fill="url(#tigerStripes)" stroke="#5C2D0C" stroke-width="1.5" stroke-linejoin="round"/>
+              <!-- Rabo curvado do Q -->
+              <path d="M 10 26 C 24 44, 44 46, 52 34 C 56 28, 48 22, 40 27 C 32 32, 24 26, 18 18 Z" fill="url(#tigerStripes)" stroke="#5C2D0C" stroke-width="1.5"/>
+              <!-- Anel externo do Q -->
+              <circle cx="0" cy="0" r="33" fill="url(#tigerStripes)" stroke="#5C2D0C" stroke-width="1.6"/>
+              <!-- Centro vazado branco -->
+              <circle cx="0" cy="0" r="16" fill="#FFFFFF" stroke="#5C2D0C" stroke-width="1.4"/>
+            </g>
+
+            <!-- UEMIA -->
+            <text x="394" y="92" text-anchor="middle" font-family="'Fredoka', sans-serif" font-weight="700" font-size="47" fill="url(#auauBlue)" stroke="#124E78" stroke-width="1.4" letter-spacing="1">
+              UEMIA
+            </text>
+          </g>
+
+          <!-- MASCOTE DIREITA: Gatinha preta com lacinhos rosa -->
+          <g transform="translate(474, 14)">
+            <!-- Rabinho -->
+            <path d="M56 92 Q70 84 68 70" fill="none" stroke="#18181B" stroke-width="4.5" stroke-linecap="round"/>
+            <!-- Corpo -->
+            <ellipse cx="42" cy="90" rx="17" ry="18" fill="#18181B"/>
+            <!-- Peitinho branco -->
+            <path d="M36 78 Q42 88 48 78 Z" fill="#FFFFFF"/>
+            <!-- Patinhas brancas -->
+            <ellipse cx="33" cy="105" rx="7" ry="4.5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+            <ellipse cx="51" cy="105" rx="7" ry="4.5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.8"/>
+            <!-- Orelhas pontudas -->
+            <polygon points="18,45 14,22 33,34" fill="#18181B"/>
+            <polygon points="66,45 70,22 51,34" fill="#18181B"/>
+            <!-- Cabeça -->
+            <ellipse cx="42" cy="54" rx="26" ry="22" fill="#18181B"/>
+            <!-- Lacinhos rosa nas orelhas -->
+            <g transform="translate(21, 31) rotate(-22)">
+              <polygon points="0,0 -7,-5 -7,5" fill="#EC4899"/>
+              <polygon points="0,0 7,-5 7,5" fill="#EC4899"/>
+              <circle cx="0" cy="0" r="2.2" fill="#FBCFE8"/>
+            </g>
+            <g transform="translate(63, 31) rotate(22)">
+              <polygon points="0,0 -7,-5 -7,5" fill="#EC4899"/>
+              <polygon points="0,0 7,-5 7,5" fill="#EC4899"/>
+              <circle cx="0" cy="0" r="2.2" fill="#FBCFE8"/>
+            </g>
+            <!-- Olhos grandes brancos -->
+            <ellipse cx="32" cy="53" rx="8.5" ry="9.5" fill="#FFFFFF"/>
+            <ellipse cx="52" cy="53" rx="8.5" ry="9.5" fill="#FFFFFF"/>
+            <circle cx="34" cy="53" r="4.5" fill="#18181B"/>
+            <circle cx="50" cy="53" r="4.5" fill="#18181B"/>
+            <circle cx="35.5" cy="51" r="1.5" fill="#FFFFFF"/>
+            <circle cx="51.5" cy="51" r="1.5" fill="#FFFFFF"/>
+            <!-- Narizinho e boquinha -->
+            <polygon points="40,63 44,63 42,66" fill="#F472B6"/>
+            <ellipse cx="42" cy="69" rx="2.5" ry="2" fill="#EF4444"/>
+            <!-- Pata levantada na boquinha -->
+            <circle cx="34" cy="74" r="5.5" fill="#18181B" stroke="#3F3F46" stroke-width="1"/>
+          </g>
+        </svg>
       </a>
 
-      <!-- Navegação superior -->
-      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-6 text-sm font-semibold text-floresta/80">
-        <a href="#destaques" class="hover:text-acao transition-colors">Destaques</a>
-        <a href="#solucoes" class="hover:text-acao transition-colors">Soluções</a>
-        <a href="#segmentos" class="hover:text-acao transition-colors">Segmentos</a>
-        <a href="#faq" class="hover:text-acao transition-colors">Dúvidas</a>
+      <!-- Menu Desktop -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#sobre" class="hover:text-brand-blue transition-colors">Sobre Nós</a>
+        <a href="#servicos" class="hover:text-brand-blue transition-colors">Serviços</a>
+        <a href="#diferenciais" class="hover:text-brand-blue transition-colors">Diferenciais</a>
+        <a href="#avaliacoes" class="hover:text-brand-blue transition-colors">Avaliações</a>
+        <a href="#contato" class="hover:text-brand-blue transition-colors">Localização</a>
       </nav>
 
-      <!-- Botão direto WhatsApp -->
-      <a
-        href="https://wa.me/5566996118881?text=Ol%C3%A1%20Vitrine%20Local%20Web!%20Gostaria%20de%20solicitar%20uma%20pr%C3%A9via%20de%20site%20para%20o%20meu%20neg%C3%B3cio."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 bg-acao hover:bg-acaoHover text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition-colors"
-      >
-        <span>WhatsApp (66) 99611-8881</span>
+      <!-- CTA WhatsApp -->
+      <a href="https://wa.me/5566996535470?text=Olá!%20Vi%20o%20site%20da%20Auauquemia%20e%20gostaria%20de%20agendar%20um%20atendimento." 
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeHover text-white font-semibold text-sm px-5 py-2.5 rounded-full shadow-md shadow-brand-orange/20 transition-all hover:-translate-y-0.5">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span>Agendar Agora</span>
       </a>
     </div>
   </header>
 
-  <main id="topo">
-    <!-- Faixa Superior de 3 Colunas Visuais (1:1 exato) com Título Serifado Sobreposto -->
-    <section id="destaques" class="relative pt-4 pb-5 sm:pb-6">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 rounded-2xl overflow-hidden border border-bordaAreia bg-cremeCard p-2.5 shadow-sm">
-          <!-- Coluna 1 (1:1) -->
-          <div class="aspect-square w-full rounded-xl overflow-hidden bg-creme border border-bordaAreia/70 p-0">
-            <img
-              src="assets/Gemini_Generated_Image_7pntwa7pntwa7pnt.jpg"
-              alt="Vitrine Express — Seu site profissional em até 48 horas"
-              class="block w-full h-full object-cover"
-              onerror="this.src='https://placehold.co/1000x1000/FAF7F2/14532D?text=Vitrine+48h';"
-            />
-          </div>
-
-          <!-- Coluna 2 (1:1) -->
-          <div class="aspect-square w-full rounded-xl overflow-hidden bg-creme border border-bordaAreia/70 p-0">
-            <img
-              src="assets/Gemini_Generated_Image_j0og5mj0og5mj0og.jpg"
-              alt="Sua empresa no mapa e na web — Combo Google Maps + Site Profissional"
-              class="block w-full h-full object-cover"
-              onerror="this.src='https://placehold.co/1000x1000/FAF7F2/14532D?text=Mapa+e+Web';"
-            />
-          </div>
-
-          <!-- Coluna 3 (1:1) -->
-          <div class="aspect-square w-full rounded-xl overflow-hidden bg-creme border border-bordaAreia/70 p-0">
-            <img
-              src="assets/Gemini_Generated_Image_eopf8deopf8deopf (1).jpg"
-              alt="Feito sob medida para o seu negócio — Vitrines por segmento"
-              class="block w-full h-full object-cover"
-              onerror="this.src='https://placehold.co/1000x1000/FAF7F2/14532D?text=Por+Segmento';"
-            />
-          </div>
+  <!-- Hero Section -->
+  <section id="inicio" class="relative overflow-hidden bg-gradient-to-br from-brand-blueLight via-white to-brand-cream pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white border border-brand-blue/20 px-4 py-1.5 rounded-full shadow-sm">
+          <span class="flex text-amber-400">
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          </span>
+          <span class="text-xs font-bold text-slate-700">4,8 estrelas no Google • Referência em Sinop - MT</span>
         </div>
 
-        <!-- Bloco de Título Serifado Centralizado Sobreposto à Borda Inferior -->
-        <div class="relative -mt-6 sm:-mt-8 z-10 mx-auto max-w-xl text-center">
-          <div class="inline-block bg-creme border border-bordaAreia px-6 sm:px-9 py-3 sm:py-3.5 rounded-2xl shadow-md">
-            <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-pino mb-0.5">
-              Presença Digital
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-[54px] font-bold text-brand-dark leading-[1.12]">
+          Saúde, carinho e cuidado completo para o seu <span class="text-brand-blue">melhor amigo</span>.
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
+          Na <strong>Clínica Veterinária e Pet Shop Auauquemia</strong>, unimos atendimento clínico especializado, vacinação, estética animal e linha completa de produtos na Av. das Figueiras, em Sinop.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+          <a href="https://wa.me/5566996535470?text=Olá!%20Vi%20o%20site%20da%20Auauquemia%20e%20gostaria%20de%20mais%20informações." 
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-base px-7 py-4 rounded-full shadow-lg shadow-brand-orange/25 transition-all hover:-translate-y-0.5">
+            <i data-lucide="calendar-check" class="w-5 h-5"></i>
+            <span>Agendar Consulta ou Banho</span>
+          </a>
+          <a href="#servicos" 
+             class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-brand-dark border border-slate-200 font-semibold text-base px-7 py-4 rounded-full transition-colors">
+            <span>Conhecer Serviços</span>
+            <i data-lucide="arrow-down" class="w-4 h-4 text-brand-blue"></i>
+          </a>
+        </div>
+
+        <div class="pt-4 flex flex-wrap items-center gap-6 text-sm text-slate-600 font-medium">
+          <div class="flex items-center gap-2">
+            <i data-lucide="shield-check" class="w-5 h-5 text-brand-blue"></i>
+            <span>Clínica e Vacinas</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="scissors" class="w-5 h-5 text-brand-orange"></i>
+            <span>Banho & Tosa com Carinho</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <i data-lucide="shopping-bag" class="w-5 h-5 text-brand-blue"></i>
+            <span>Farmácia e Pet Shop</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destaque Visual -->
+      <div class="lg:col-span-5 relative">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/4.3]">
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=900&q=85" 
+               alt="Cachorro feliz recebendo cuidados veterinários" 
+               onerror="this.onerror=null;this.src='https://placehold.co/900x960/1E88C7/FFFFFF?text=Auauquemia+Pet+Shop';"
+               class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900/55 via-transparent to-transparent"></div>
+          <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-brand-blueLight text-brand-blue flex items-center justify-center shrink-0">
+              <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="font-display font-bold text-brand-dark text-base leading-tight">Atendimento Humanizado</p>
+              <p class="text-xs text-slate-600 mt-0.5">+114 tutores satisfeitos avaliam com 4,8 ⭐</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre / Autoridade -->
+  <section id="sobre" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5 order-2 lg:order-1">
+        <div class="grid grid-cols-2 gap-4">
+          <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=600&q=80" 
+               alt="Atendimento veterinário dedicado" 
+               onerror="this.onerror=null;this.src='https://placehold.co/600x600/E8F4FB/1E88C7?text=Clinica+Veterinaria';"
+               class="rounded-2xl shadow-md object-cover h-60 w-full" />
+          <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=600&q=80" 
+               alt="Cuidado e higiene no banho e tosa" 
+               onerror="this.onerror=null;this.src='https://placehold.co/600x600/FFF8F4/C95B2B?text=Banho+e+Tosa';"
+               class="rounded-2xl shadow-md object-cover h-60 w-full mt-6" />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 order-1 lg:order-2 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">Quem Somos</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark">
+          A química perfeita entre medicina veterinária e amor pelos animais
+        </h2>
+        <p class="text-slate-600 leading-relaxed">
+          Localizada em ponto estratégico na <strong>Av. das Figueiras, Setor Comercial de Sinop</strong>, a <strong>Auauquemia</strong> nasceu com o propósito de oferecer um ambiente seguro, acolhedor e completo para cães e gatos.
+        </p>
+        <p class="text-slate-600 leading-relaxed">
+          Seja para uma consulta preventiva, protocolo vacinal atualizado, exames ou aquele banho relaxante com tosa higiênica, nossa equipe trata cada pet como membro da família, garantindo tranquilidade total para você.
+        </p>
+
+        <div class="grid sm:grid-cols-3 gap-4 pt-3">
+          <div class="p-4 rounded-2xl bg-brand-blueLight/60 border border-brand-blue/10">
+            <p class="font-display text-2xl font-bold text-brand-blue">4,8 ⭐</p>
+            <p class="text-xs font-semibold text-slate-600 mt-1">Nota média no Google</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-brand-cream border border-brand-orange/15">
+            <p class="font-display text-2xl font-bold text-brand-orange">100%</p>
+            <p class="text-xs font-semibold text-slate-600 mt-1">Foco no bem-estar pet</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-brand-blueLight/60 border border-brand-blue/10">
+            <p class="font-display text-2xl font-bold text-brand-blue">Completo</p>
+            <p class="text-xs font-semibold text-slate-600 mt-1">Clínica, Estética & Loja</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços / Especialidades -->
+  <section id="servicos" class="py-20 bg-slate-50 border-y border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-blue">Nossas Especialidades</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark">
+          Tudo o que o seu pet precisa em um só lugar
+        </h2>
+        <p class="text-slate-600">
+          Estrutura preparada para atender desde a prevenção clínica até a estética e nutrição diária.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-brand-blueLight text-brand-blue flex items-center justify-center mb-5">
+            <i data-lucide="stethoscope" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Consultas Veterinárias</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Avaliação clínica detalhada para cães e gatos, acompanhamento preventivo, diagnósticos precisos e orientações personalizadas.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-brand-cream text-brand-orange flex items-center justify-center mb-5">
+            <i data-lucide="syringe" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Vacinação e Prevenção</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Vacinas importadas com controle rigoroso de temperatura, vermifugação e proteção completa contra parasitas.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-brand-blueLight text-brand-blue flex items-center justify-center mb-5">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Banho & Tosa</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Higiene completa com produtos dermatológicos seguros, tosa na tesoura ou máquina, hidratação e corte de unhas sem estresse.
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-brand-cream text-brand-orange flex items-center justify-center mb-5">
+            <i data-lucide="activity" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Exames e Procedimentos</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Coleta de exames laboratoriais e acompanhamento clínico ágil para garantir diagnósticos rápidos e assertivos.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-brand-blueLight text-brand-blue flex items-center justify-center mb-5">
+            <i data-lucide="pill" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Farmácia Veterinária</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Linha completa de medicamentos, antipulgas, carrapaticidas e suplementos prescritos com orientação profissional.
+          </p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-brand-cream text-brand-orange flex items-center justify-center mb-5">
+            <i data-lucide="bone" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-dark mb-2">Pet Shop & Rações</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Rações Super Premium, petiscos, brinquedos, caminhas e acessórios selecionados para o conforto do seu pet.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais / Como Funciona -->
+  <section id="diferenciais" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="bg-brand-blue rounded-3xl p-8 sm:p-12 lg:p-16 text-white relative overflow-hidden">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-200">Praticidade & Cuidado</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">
+            Como funciona o atendimento na Auauquemia
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 relative z-10">
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-full bg-brand-orange text-white font-display font-bold flex items-center justify-center mb-4">
+              1
+            </div>
+            <h3 class="font-display text-xl font-bold mb-2">Chame no WhatsApp</h3>
+            <p class="text-sm text-sky-100 leading-relaxed">
+              Envie uma mensagem rápida informando o nome do seu pet e o serviço desejado (consulta, vacina ou banho e tosa).
             </p>
-            <h1 class="font-serif font-extrabold text-2xl sm:text-3xl lg:text-4xl text-floresta leading-tight">
-              Sua Vitrine Local.
-            </h1>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-full bg-brand-orange text-white font-display font-bold flex items-center justify-center mb-4">
+              2
+            </div>
+            <h3 class="font-display text-xl font-bold mb-2">Horário Sem Espera</h3>
+            <p class="text-sm text-sky-100 leading-relaxed">
+              Organizamos a agenda para evitar filas e reduzir o estresse dos cães e gatos durante a recepção.
+            </p>
+          </div>
+
+          <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-full bg-brand-orange text-white font-display font-bold flex items-center justify-center mb-4">
+              3
+            </div>
+            <h3 class="font-display text-xl font-bold mb-2">Cuidado e Retorno</h3>
+            <p class="text-sm text-sky-100 leading-relaxed">
+              Atendimento transparente com orientações claras ao tutor e aviso assim que seu pet estiver pronto e cheiroso.
+            </p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Área Principal em Duas Colunas (Editorial Esquerda + Barra Lateral Fixa Direita) -->
-    <section id="solucoes" class="pt-2 pb-16 sm:pb-20 px-4 sm:px-6 lg:px-8">
-      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-9 items-start">
-
-        <!-- Coluna Esquerda: Conteúdo Editorial Completo sobre Serviços -->
-        <div class="lg:col-span-8 space-y-6">
-
-          <!-- Card Horizontal 1: Suporte & Manutenção Direta -->
-          <article class="bg-white rounded-2xl border border-bordaAreia p-4 sm:p-5 flex flex-col sm:flex-row gap-5 items-center shadow-sm">
-            <div class="w-full sm:w-44 md:w-48 aspect-square rounded-xl bg-creme border border-bordaAreia/70 p-0 shrink-0 overflow-hidden">
-              <img
-                src="assets/Gemini_Generated_Image_eopf8deopf8deopf (2).jpg"
-                alt="Sua vitrine sempre atualizada com suporte e manutenção direta"
-                class="block w-full h-full object-cover"
-                onerror="this.src='https://placehold.co/400x400/FAF7F2/14532D?text=Suporte+Direto';"
-              />
+  <!-- Prova Social / Avaliações -->
+  <section id="avaliacoes" class="py-20 bg-brand-cream/70 border-t border-orange-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">O que dizem os tutores</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark mt-2">
+            Reputação comprovada em Sinop
+          </h2>
+        </div>
+        <div class="inline-flex items-center gap-3 bg-white px-5 py-3 rounded-2xl border border-orange-100 shadow-sm">
+          <div class="text-2xl font-display font-bold text-brand-dark">4,8</div>
+          <div>
+            <div class="flex text-amber-400">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
             </div>
-            <div class="space-y-2.5 flex-1">
-              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-acao">
-                Suporte & Manutenção Direta
-              </span>
-              <h2 class="font-serif font-bold text-xl sm:text-2xl text-floresta leading-snug">
-                Sua vitrine sempre atualizada com atendimento rápido no WhatsApp
-              </h2>
-              <p class="text-sm text-floresta/80 leading-relaxed">
-                Troca de fotos, novos serviços, horários e campanhas atualizados sem complicação técnica, falando direto no (66) 99611-8881.
-              </p>
-              <div class="pt-1">
-                <a
-                  href="https://wa.me/5566996118881?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20suporte%20e%20atualiza%C3%A7%C3%A3o%20cont%C3%ADnua%20na%20Vitrine%20Local%20Web."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 text-sm font-bold text-floresta hover:text-acao transition-colors"
-                >
-                  <span>Falar com o suporte</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
+            <p class="text-xs text-slate-500 font-medium">Baseado em +114 avaliações no Google</p>
+          </div>
+        </div>
+      </div>
 
-          <!-- Card Horizontal 2: Prova Gratuita -->
-          <article class="bg-white rounded-2xl border border-bordaAreia p-4 sm:p-5 flex flex-col sm:flex-row gap-5 items-center shadow-sm">
-            <div class="w-full sm:w-44 md:w-48 aspect-square rounded-xl bg-floresta border border-bordaAreia/70 p-0 shrink-0 overflow-hidden">
-              <img
-                src="assets/Gemini_Generated_Image_eopf8deopf8deopf.jpg"
-                alt="Prova Gratuita — Veja seu site pronto antes de fechar"
-                class="block w-full h-full object-cover"
-                onerror="this.src='https://placehold.co/400x400/14532D/FAF7F2?text=Prova+Gratuita';"
-              />
-            </div>
-            <div class="space-y-2.5 flex-1">
-              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-pino">
-                Prova Gratuita
-              </span>
-              <h2 class="font-serif font-bold text-xl sm:text-2xl text-floresta leading-snug">
-                Veja seu site pronto antes de fechar, sem compromisso
-              </h2>
-              <p class="text-sm text-floresta/80 leading-relaxed">
-                Envie o nome da sua empresa e o link do seu Instagram ou Google Maps para receber uma demonstração personalizada.
-              </p>
-              <div class="pt-1">
-                <a
-                  href="https://wa.me/5566996118881?text=Ol%C3%A1!%20Quero%20receber%20uma%20pr%C3%A9via%20gratuita%20do%20site%20da%20minha%20empresa."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 text-sm font-bold text-floresta hover:text-acao transition-colors"
-                >
-                  <span>Solicitar minha prévia gratuita</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card Horizontal 3: Vitrine Express 48h -->
-          <article class="bg-white rounded-2xl border border-bordaAreia p-4 sm:p-5 flex flex-col sm:flex-row gap-5 items-center shadow-sm">
-            <div class="w-full sm:w-44 md:w-48 aspect-square rounded-xl bg-creme border border-bordaAreia/70 p-0 shrink-0 overflow-hidden">
-              <img
-                src="assets/Gemini_Generated_Image_7pntwa7pntwa7pnt.jpg"
-                alt="Vitrine Express — Página de Alta Conversão em até 48 horas"
-                class="block w-full h-full object-cover"
-                onerror="this.src='https://placehold.co/400x400/FAF7F2/14532D?text=Vitrine+Express';"
-              />
-            </div>
-            <div class="space-y-2.5 flex-1">
-              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-acao">
-                Vitrine Express • Entrega Rápida
-              </span>
-              <h2 class="font-serif font-bold text-xl sm:text-2xl text-floresta leading-snug">
-                Seu site profissional no ar em até 48 horas com foco em conversão
-              </h2>
-              <p class="text-sm text-floresta/80 leading-relaxed">
-                Página leve, visual moderno e exclusivo, preparada para abrir instantaneamente no celular e direcionar clientes para o seu WhatsApp.
-              </p>
-              <div class="pt-1">
-                <a
-                  href="https://wa.me/5566996118881?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Vitrine%20Express%20em%20at%C3%A9%2048%20horas."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1.5 text-sm font-bold text-floresta hover:text-acao transition-colors"
-                >
-                  <span>Quero lançar meu site em 48h</span>
-                  <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Novo Bloco Editorial 1: Soluções Sob Medida por Segmento -->
-          <section id="segmentos" class="bg-white rounded-2xl border border-bordaAreia p-5 sm:p-7 shadow-sm space-y-5">
-            <div class="space-y-1.5 border-b border-bordaAreia pb-4">
-              <span class="inline-block text-[11px] font-bold uppercase tracking-[0.14em] text-acao">
-                Estrutura Especializada
-              </span>
-              <h2 class="font-serif font-bold text-2xl sm:text-3xl text-floresta leading-tight">
-                Vitrines pensadas para o perfil do seu negócio
-              </h2>
-              <p class="text-sm text-floresta/80 leading-relaxed">
-                Organizamos as informações mais buscadas pelos seus clientes para transformar visitas vindas do Google e do Instagram em atendimentos reais.
-              </p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <!-- Segmento 1 -->
-              <div class="rounded-xl bg-creme border border-bordaAreia p-4 space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="text-xs font-extrabold uppercase tracking-wider text-floresta">Clínicas & Consultórios</span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-acao"></span>
-                </div>
-                <p class="text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Apresentação de especialidades, convênios, localização exata no mapa e botão direto para agendamento de consultas sem espera.
-                </p>
-              </div>
-
-              <!-- Segmento 2 -->
-              <div class="rounded-xl bg-creme border border-bordaAreia p-4 space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="text-xs font-extrabold uppercase tracking-wider text-floresta">Beleza & Bem-Estar</span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-pino"></span>
-                </div>
-                <p class="text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Vitrine visual de procedimentos, horários de atendimento, depoimentos de clientes e acesso rápido para reservar horários pelo WhatsApp.
-                </p>
-              </div>
-
-              <!-- Segmento 3 -->
-              <div class="rounded-xl bg-creme border border-bordaAreia p-4 space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="text-xs font-extrabold uppercase tracking-wider text-floresta">Escritórios & Serviços</span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-floresta"></span>
-                </div>
-                <p class="text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Credibilidade profissional para advocacia, contabilidade, engenharia e consultorias com domínio próprio e captação qualificada de contatos.
-                </p>
-              </div>
-
-              <!-- Segmento 4 -->
-              <div class="rounded-xl bg-creme border border-bordaAreia p-4 space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="text-xs font-extrabold uppercase tracking-wider text-floresta">Pet Shops & Comércio Local</span>
-                  <span class="w-2.5 h-2.5 rounded-full bg-acao"></span>
-                </div>
-                <p class="text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Destaque para serviços, entrega rápida, rota no Google Maps e campanhas sazonais prontas para receber cliques de anúncios locais.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          <!-- Novo Bloco Editorial 2: Por que conectar Google Maps + Site Próprio -->
-          <section class="bg-cremeCard rounded-2xl border border-bordaAreia p-5 sm:p-7 shadow-sm space-y-5">
-            <div class="space-y-1.5">
-              <span class="inline-block text-[11px] font-bold uppercase tracking-[0.14em] text-pino">
-                Estratégia Local Completa
-              </span>
-              <h2 class="font-serif font-bold text-2xl sm:text-3xl text-floresta leading-tight">
-                Por que unir seu Perfil no Google a um Site Oficial?
-              </h2>
-              <p class="text-sm text-floresta/80 leading-relaxed">
-                Depender apenas de redes sociais ou deixar o botão Website vazio no Google faz sua empresa perder clientes prontos para comprar.
-              </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <div class="bg-white rounded-xl border border-bordaAreia p-4 space-y-2">
-                <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-floresta text-creme font-serif font-bold text-sm">
-                  01
-                </span>
-                <h3 class="font-serif font-bold text-base text-floresta">
-                  Autoridade nas Buscas
-                </h3>
-                <p class="text-xs text-floresta/80 leading-relaxed">
-                  Um site próprio com domínio da sua marca fortalece a relevância do seu perfil no Google Maps e transmite confiança imediata.
-                </p>
-              </div>
-
-              <div class="bg-white rounded-xl border border-bordaAreia p-4 space-y-2">
-                <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-acao text-white font-serif font-bold text-sm">
-                  02
-                </span>
-                <h3 class="font-serif font-bold text-base text-floresta">
-                  Velocidade no 4G e 5G
-                </h3>
-                <p class="text-xs text-floresta/80 leading-relaxed">
-                  Mais de 85% das buscas locais acontecem no celular. Nossas páginas abrem rápido sem exigir login ou distrações de feed.
-                </p>
-              </div>
-
-              <div class="bg-white rounded-xl border border-bordaAreia p-4 space-y-2">
-                <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-pino text-white font-serif font-bold text-sm">
-                  03
-                </span>
-                <h3 class="font-serif font-bold text-base text-floresta">
-                  Destino Certo para Anúncios
-                </h3>
-                <p class="text-xs text-floresta/80 leading-relaxed">
-                  Receba visitantes de campanhas de tráfego pago em uma vitrine organizada, com oferta clara e chamada direta para o WhatsApp.
-                </p>
-              </div>
-            </div>
-
-            <div class="bg-floresta text-creme rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-              <div class="space-y-1">
-                <p class="font-serif font-bold text-base sm:text-lg text-white">
-                  Quer ativar o Combo Google Maps + Site Profissional?
-                </p>
-                <p class="text-xs text-creme/85">
-                  Estruturamos seu site oficial e otimizamos a integração com o seu perfil comercial.
-                </p>
-              </div>
-              <a
-                href="https://wa.me/5566996118881?text=Ol%C3%A1%20Vitrine%20Local%20Web!%20Quero%20saber%20mais%20sobre%20o%20Combo%20Google%20Maps%20%2B%20Site%20Profissional."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="shrink-0 bg-acao hover:bg-acaoHover text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl transition-colors"
-              >
-                Consultar no WhatsApp
-              </a>
-            </div>
-          </section>
-
-          <!-- Novo Bloco Editorial 3: Perguntas Frequentes (FAQ) -->
-          <section id="faq" class="bg-white rounded-2xl border border-bordaAreia p-5 sm:p-7 shadow-sm space-y-4">
-            <div class="space-y-1 border-b border-bordaAreia pb-3.5">
-              <span class="inline-block text-[11px] font-bold uppercase tracking-[0.14em] text-acao">
-                Tira-Dúvidas
-              </span>
-              <h2 class="font-serif font-bold text-2xl text-floresta leading-tight">
-                Perguntas Frequentes
-              </h2>
-            </div>
-
-            <div class="divide-y divide-bordaAreia">
-              <details class="py-3.5 group" open>
-                <summary class="flex items-center justify-between cursor-pointer list-none font-serif font-bold text-base text-floresta">
-                  <span>Como funciona a prévia gratuita antes de fechar?</span>
-                  <span class="text-acao font-sans text-lg font-bold transition-transform group-open:rotate-45">+</span>
-                </summary>
-                <p class="pt-2 text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Você envia o nome da sua empresa e o link do Instagram ou Perfil no Google pelo WhatsApp. Montamos uma demonstração visual personalizada para você avaliar o layout antes de aprovar.
-                </p>
-              </details>
-
-              <details class="py-3.5 group">
-                <summary class="flex items-center justify-between cursor-pointer list-none font-serif font-bold text-base text-floresta">
-                  <span>Em quanto tempo o site fica pronto e publicado?</span>
-                  <span class="text-acao font-sans text-lg font-bold transition-transform group-open:rotate-45">+</span>
-                </summary>
-                <p class="pt-2 text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Após a aprovação da prévia e envio das informações principais do negócio, sua página profissional fica pronta e configurada em até 48 horas.
-                </p>
-              </details>
-
-              <details class="py-3.5 group">
-                <summary class="flex items-center justify-between cursor-pointer list-none font-serif font-bold text-base text-floresta">
-                  <span>Vocês ajudam com domínio próprio e integração ao Google?</span>
-                  <span class="text-acao font-sans text-lg font-bold transition-transform group-open:rotate-45">+</span>
-                </summary>
-                <p class="pt-2 text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Sim. Auxiliamos na configuração do domínio próprio, segurança HTTPS e na vinculação do endereço oficial ao botão Website do seu perfil no Google Maps.
-                </p>
-              </details>
-
-              <details class="py-3.5 group">
-                <summary class="flex items-center justify-between cursor-pointer list-none font-serif font-bold text-base text-floresta">
-                  <span>Como faço para atualizar fotos, textos ou telefone depois?</span>
-                  <span class="text-acao font-sans text-lg font-bold transition-transform group-open:rotate-45">+</span>
-                </summary>
-                <p class="pt-2 text-xs sm:text-sm text-floresta/80 leading-relaxed">
-                  Basta enviar uma mensagem direta para o nosso WhatsApp (66) 99611-8881 solicitando a alteração de fotos, serviços, promoções ou horários de atendimento.
-                </p>
-              </details>
-            </div>
-          </section>
-
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-4">
+          <div class="flex text-amber-400">
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          </div>
+          <p class="text-sm text-slate-600 italic leading-relaxed">
+            "Atendimento maravilhoso! Cuidam dos nossos bichinhos com muito carinho e atenção. Profissionais super atenciosos e ambiente muito limpo."
+          </p>
+          <p class="text-xs font-bold text-brand-dark">— Cliente verificado no Google</p>
         </div>
 
-        <!-- Coluna Direita: Barra Lateral Fixa com Caixa de Destaque + 4 Artes Verticais (4:5) -->
-        <aside id="previa-whatsapp" class="lg:col-span-4 lg:sticky lg:top-6 space-y-5">
-          <div class="bg-cremeCard rounded-2xl border border-bordaAreia p-5 shadow-sm space-y-5">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-4">
+          <div class="flex text-amber-400">
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          </div>
+          <p class="text-sm text-slate-600 italic leading-relaxed">
+            "Levo meus cães para consulta e banho e tosa há bastante tempo. Sempre voltam lindos, cheirosos e super tranquilos. Recomendo de olhos fechados!"
+          </p>
+          <p class="text-xs font-bold text-brand-dark">— Tutora em Sinop - MT</p>
+        </div>
 
-            <!-- Caixa de Chamada em Destaque -->
-            <div class="bg-floresta text-creme rounded-2xl p-5 text-center space-y-3 shadow-sm">
-              <div class="flex justify-center">
-                <span class="w-12 h-12 rounded-full overflow-hidden flex items-center justify-center bg-transparent">
-                  <img
-                    src="assets/Gemini_Generated_Image_qghqshqghqshqghq-removebg-preview.png"
-                    alt="Vitrine Local Web"
-                    class="w-full h-full object-contain"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                  />
-                  <span style="display:none;" class="w-full h-full rounded-full bg-creme text-floresta font-serif font-extrabold text-xs items-center justify-center">
-                    VLW
-                  </span>
-                </span>
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 space-y-4">
+          <div class="flex text-amber-400">
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+          </div>
+          <p class="text-sm text-slate-600 italic leading-relaxed">
+            "Ótima localização na Av. das Figueiras, preços justos e equipe extremamente dedicada. Resolvem tudo desde a consulta até os medicamentos."
+          </p>
+          <p class="text-xs font-bold text-brand-dark">— Cliente verificado no Google</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Localização e Contato -->
+  <section id="contato" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-8 sm:p-10 border border-slate-200/80">
+        <div class="lg:col-span-6 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-blue">Onde Estamos</span>
+          <h2 class="font-display text-3xl font-bold text-brand-dark">
+            Venha nos visitar em Sinop - MT
+          </h2>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Fácil acesso no Setor Comercial de Sinop. Agende seu horário pelo WhatsApp ou passe na loja para conhecer nossa estrutura.
+          </p>
+
+          <div class="space-y-4 text-sm">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-brand-blueLight text-brand-blue flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
               </div>
-              <span class="inline-block text-[10px] font-bold uppercase tracking-[0.16em] bg-pino text-white px-3 py-1 rounded-full">
-                Atendimento Direto
-              </span>
-              <h2 class="font-serif font-bold text-xl leading-snug text-white">
-                Peça uma prévia do seu site no WhatsApp
-              </h2>
-              <p class="text-xs sm:text-sm text-creme/85 leading-relaxed">
-                Envie o nome da sua empresa e o link do seu Instagram ou Google Maps para conversarmos.
-              </p>
-              <form id="formPreviaLateral" class="space-y-2.5 pt-1 text-left">
-                <input
-                  type="text"
-                  id="empresaInput"
-                  placeholder="Nome da sua empresa"
-                  aria-label="Nome da sua empresa"
-                  class="w-full rounded-xl bg-creme text-floresta placeholder:text-floresta/55 px-3.5 py-2.5 text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-acao"
-                />
-                <button
-                  type="submit"
-                  class="w-full bg-acao hover:bg-acaoHover text-white font-bold text-xs sm:text-sm py-3 px-4 rounded-xl shadow transition-colors cursor-pointer"
-                >
-                  Chamar no WhatsApp (66) 99611-8881
-                </button>
-              </form>
+              <div>
+                <p class="font-bold text-brand-dark">Endereço</p>
+                <p class="text-slate-600">Av. das Figueiras, 3587 - Setor Comercial, Sinop - MT</p>
+              </div>
             </div>
 
-            <!-- 4 Artes Verticais (4:5) em Largura Total da Coluna Lateral, sem título acima e sem sobras -->
-            <div class="space-y-4">
-              <a
-                href="https://wa.me/5566996118881?text=Ol%C3%A1!%20Quero%20saber%20como%20funciona%20o%20passo%20a%20passo%20do%20zero%20ao%20ar%20da%20Vitrine%20Local%20Web."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="block w-full aspect-[4/5] rounded-2xl overflow-hidden border border-bordaAreia bg-creme p-0 shadow-sm hover:border-floresta transition-colors"
-                title="Do zero ao ar em 3 passos"
-              >
-                <img
-                  src="assets/Gemini_Generated_Image_6daz916daz916daz (3).jpg"
-                  alt="Do zero ao ar em 3 passos — Protótipo personalizado, domínio próprio e integrado ao Google e WhatsApp"
-                  class="block w-full h-full object-cover"
-                  onerror="this.src='https://placehold.co/800x1000/FAF7F2/14532D?text=Do+Zero+ao+Ar+em+3+Passos';"
-                />
-              </a>
-
-              <a
-                href="https://wa.me/5566996118881?text=Ol%C3%A1!%20Quero%20um%20site%20ultraleve%20otimizado%20para%20celular%20com%20bot%C3%A3o%20direto%20para%20WhatsApp."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="block w-full aspect-[4/5] rounded-2xl overflow-hidden border border-bordaAreia bg-floresta p-0 shadow-sm hover:border-acao transition-colors"
-                title="85% dos clientes locais acessam seu site pelo celular"
-              >
-                <img
-                  src="assets/Gemini_Generated_Image_6daz916daz916daz (4).jpg"
-                  alt="85% dos clientes locais acessam seu site pelo celular — Páginas ultraleves no 4G e 5G"
-                  class="block w-full h-full object-cover"
-                  onerror="this.src='https://placehold.co/800x1000/14532D/FAF7F2?text=85%25+Acesso+Mobile';"
-                />
-              </a>
-
-              <a
-                href="https://wa.me/5566996118881?text=Ol%C3%A1!%20Quero%20colocar%20um%20site%20oficial%20no%20bot%C3%A3o%20Website%20do%20meu%20perfil%20no%20Google."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="block w-full aspect-[4/5] rounded-2xl overflow-hidden border border-bordaAreia bg-creme p-0 shadow-sm hover:border-floresta transition-colors"
-                title="Não deixe o botão Website do seu perfil vazio no Google"
-              >
-                <img
-                  src="assets/Gemini_Generated_Image_6daz916daz916daz (5).jpg"
-                  alt="Não deixe o botão Website do seu perfil vazio no Google — Perfil Verificado + Site Oficial"
-                  class="block w-full h-full object-cover"
-                  onerror="this.src='https://placehold.co/800x1000/FAF7F2/14532D?text=Perfil+Verificado+%2B+Site';"
-                />
-              </a>
-
-              <a
-                href="https://wa.me/5566996118881?text=Ol%C3%A1!%20Quero%20uma%20p%C3%A1gina%20de%20alta%20convers%C3%A3o%20pronta%20para%20receber%20meus%20an%C3%BAncios%20de%20tr%C3%A1fego%20pago."
-                target="_blank"
-                rel="noopener noreferrer"
-                class="block w-full aspect-[4/5] rounded-2xl overflow-hidden border border-bordaAreia bg-creme p-0 shadow-sm hover:border-floresta transition-colors"
-                title="Tráfego pago sem site é como convidar clientes para uma loja fechada"
-              >
-                <img
-                  src="assets/Gemini_Generated_Image_g7ysy2g7ysy2g7ys.jpg"
-                  alt="Tráfego pago sem site é como convidar clientes para uma loja fechada"
-                  class="block w-full h-full object-cover"
-                  onerror="this.src='https://placehold.co/800x1000/FAF7F2/14532D?text=Trafego+Pago+com+Site';"
-                />
-              </a>
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-brand-cream text-brand-orange flex items-center justify-center shrink-0">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-bold text-brand-dark">Telefone / WhatsApp</p>
+                <p class="text-slate-600">(66) 99653-5470</p>
+              </div>
             </div>
 
-            <!-- Dados de contato -->
-            <div class="pt-3 border-t border-bordaAreia text-xs text-floresta/80 space-y-1">
-              <p class="font-bold text-floresta">vitrinelocalweb.com.br</p>
-              <p>Atendimento via WhatsApp • (66) 99611-8881</p>
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-brand-blueLight text-brand-blue flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-bold text-brand-dark">Horário de Atendimento</p>
+                <p class="text-slate-600">Segunda a Sexta: 07h30 às 18h00 • Sábado: 07h30 às 12h00</p>
+              </div>
             </div>
           </div>
-        </aside>
 
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="https://wa.me/5566996535470?text=Olá!%20Vi%20o%20site%20da%20Auauquemia%20e%20gostaria%20de%20mais%20informações." 
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-sm px-6 py-3.5 rounded-full shadow-md transition-all">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Falar no WhatsApp</span>
+            </a>
+            <a href="https://www.instagram.com/auauquemia.sinop/" 
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-brand-dark border border-slate-300 font-semibold text-sm px-6 py-3.5 rounded-full transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4 text-brand-orange"></i>
+              <span>@auauquemia.sinop</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm h-80 bg-slate-200">
+            <iframe 
+              title="Mapa Clínica Veterinária e Pet Shop Auauquemia"
+              src="https://www.google.com/maps?q=Av.+das+Figueiras,+3587+-+Setor+Comercial,+Sinop+-+MT&output=embed" 
+              class="w-full h-full border-0" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
   <!-- Rodapé -->
-  <footer class="bg-floresta text-creme py-8 px-4 sm:px-6 lg:px-8 border-t border-florestaEscura">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-      <div class="flex flex-col sm:flex-row items-center gap-3.5">
-        <img
-          src="assets/Gemini_Generated_Image_qghqshqghqshqghq-removebg-preview.png"
-          alt="Logo Vitrine Local Web"
-          class="w-11 h-11 rounded-full object-contain shrink-0"
-          onerror="this.style.display='none';"
-        />
-        <div class="space-y-0.5">
-          <p class="font-serif font-bold text-base text-white">Vitrine Local Web</p>
-          <p class="text-xs text-creme/75">Presença digital e sites profissionais • vitrinelocalweb.com.br</p>
-          <p class="text-xs text-creme/85 font-medium pt-0.5">Rua Otávio Pereira Lima, 3215, Jardim Tarumãs, Sinop-MT</p>
+  <footer class="bg-brand-dark text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-3">
+        <div class="bg-white px-3 py-1.5 rounded-xl">
+          <svg viewBox="0 0 560 135" class="h-8 w-auto" role="img" aria-label="Logo Clínica Veterinária Auauquemia">
+            <g transform="translate(8, 12)">
+              <ellipse cx="44" cy="94" rx="18" ry="15" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+              <rect x="31" y="96" width="10" height="14" rx="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+              <rect x="45" y="96" width="10" height="14" rx="5" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+              <path d="M22 44 C10 48 8 68 18 70 C24 71 26 60 26 52 Z" fill="#1E293B"/>
+              <path d="M66 42 C78 46 80 66 70 68 C64 69 62 58 62 50 Z" fill="#1E293B"/>
+              <ellipse cx="44" cy="56" rx="25" ry="23" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+              <ellipse cx="33" cy="54" rx="11" ry="12" fill="#1E293B"/>
+              <circle cx="33" cy="54" r="6.5" fill="#FFFFFF"/>
+              <circle cx="34.5" cy="54" r="3.5" fill="#1E293B"/>
+              <path d="M51 54 Q56 58 61 54" fill="none" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+              <ellipse cx="45" cy="64" rx="4.5" ry="3.2" fill="#1E293B"/>
+              <path d="M37 69 C34 75 38 80 42 76 L43 70 Z" fill="#EF4444"/>
+            </g>
+            <text x="382" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="16" fill="#1E293B">Clínica Veterinária</text>
+            <text x="172" y="92" text-anchor="middle" font-family="'Fredoka', sans-serif" font-weight="700" font-size="47" fill="#1E88C7" stroke="#124E78" stroke-width="1.4">AUAU</text>
+            <g transform="translate(277, 66)">
+              <polygon points="-28,-22 -24,-44 -10,-30" fill="#E8751A" stroke="#5C2D0C" stroke-width="1.5"/>
+              <polygon points="28,-22 24,-44 10,-30" fill="#E8751A" stroke="#5C2D0C" stroke-width="1.5"/>
+              <path d="M 10 26 C 24 44, 44 46, 52 34 C 56 28, 48 22, 40 27 C 32 32, 24 26, 18 18 Z" fill="#E8751A" stroke="#5C2D0C" stroke-width="1.5"/>
+              <circle cx="0" cy="0" r="33" fill="#E8751A" stroke="#5C2D0C" stroke-width="1.6"/>
+              <circle cx="0" cy="0" r="16" fill="#FFFFFF" stroke="#5C2D0C" stroke-width="1.4"/>
+            </g>
+            <text x="394" y="92" text-anchor="middle" font-family="'Fredoka', sans-serif" font-weight="700" font-size="47" fill="#1E88C7" stroke="#124E78" stroke-width="1.4">UEMIA</text>
+            <g transform="translate(474, 14)">
+              <ellipse cx="42" cy="90" rx="17" ry="18" fill="#18181B"/>
+              <polygon points="18,45 14,22 33,34" fill="#18181B"/>
+              <polygon points="66,45 70,22 51,34" fill="#18181B"/>
+              <ellipse cx="42" cy="54" rx="26" ry="22" fill="#18181B"/>
+              <ellipse cx="32" cy="53" rx="8.5" ry="9.5" fill="#FFFFFF"/>
+              <ellipse cx="52" cy="53" rx="8.5" ry="9.5" fill="#FFFFFF"/>
+              <circle cx="34" cy="53" r="4.5" fill="#18181B"/>
+              <circle cx="50" cy="53" r="4.5" fill="#18181B"/>
+            </g>
+          </svg>
         </div>
+        <span class="text-slate-400 font-sans font-normal text-xs">© 2026 Todos os direitos reservados.</span>
       </div>
-      <a
-        href="https://wa.me/5566996118881?text=Ol%C3%A1%20Vitrine%20Local%20Web!%20Gostaria%20de%20solicitar%20uma%20pr%C3%A9via%20do%20meu%20site."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 bg-acao hover:bg-acaoHover text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors shrink-0"
-      >
-        <span>WhatsApp: (66) 99611-8881</span>
-      </a>
+      <p>Av. das Figueiras, 3587 • Setor Comercial • Sinop - MT</p>
     </div>
   </footer>
 
+  <!-- Botão Flutuante do WhatsApp -->
+  <a href="https://wa.me/5566996535470?text=Olá!%20Vi%20o%20site%20da%20Auauquemia%20e%20gostaria%20de%20mais%20informações." 
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Falar pelo WhatsApp"
+     class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm px-5 py-3.5 rounded-full shadow-xl shadow-emerald-950/20 transition-transform hover:scale-105">
+    <i data-lucide="message-circle" class="w-5 h-5 fill-white"></i>
+    <span class="hidden sm:inline">Agendar via WhatsApp</span>
+  </a>
+
   <script>
-    // Envia o nome da empresa informado na barra lateral direto para o WhatsApp da Vitrine Local Web
-    document.getElementById('formPreviaLateral').addEventListener('submit', function (event) {
-      event.preventDefault();
-      const nomeEmpresa = document.getElementById('empresaInput').value.trim();
-      const mensagemBase = nomeEmpresa
-        ? `Olá Vitrine Local Web! Gostaria de solicitar uma prévia de site para a empresa *${nomeEmpresa}*.`
-        : 'Olá Vitrine Local Web! Gostaria de solicitar uma prévia de site para o meu negócio.';
-      const url = `https://wa.me/5566996118881?text=${encodeURIComponent(mensagemBase)}`;
-      window.open(url, '_blank', 'noopener,noreferrer');
-    });
+    lucide.createIcons();
   </script>
 </body>
 </html>

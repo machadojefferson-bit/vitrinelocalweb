@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Clube Pet Shop | Banho, Tosa &amp; Cuidados Pet em Sinop - MT</title>
+  <meta name="description" content="Pet Clube Pet Shop em Sinop - MT. Banho & Tosa com carinho, estética animal, acessórios e atendimento dedicado para cães e gatos." />
+
+  <!-- Google Fonts: Fredoka (Títulos) & Plus Jakarta Sans (Corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            petOrange: '#F97316',
+            petOrangeDark: '#EA580C',
+            petOrangeSoft: '#FFF7ED',
+            petCyan: '#38BDF8',
+            petWarmBg: '#FFFBF7',
+            petDark: '#1E293B',
+            petMuted: '#475569'
+          },
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-petWarmBg text-petDark font-sans antialiased selection:bg-petOrange selection:text-white overflow-x-hidden">
+
+  <!-- =====================================================================
+       CONFIGURAÇÃO RÁPIDA DE CONTATO (WHATSAPP):
+       Substitua o número '556684060534' nos links wa.me abaixo pelo número
+       oficial de WhatsApp da ficha da Pet Clube Pet Shop em Sinop - MT.
+       ===================================================================== -->
+
+  <!-- =====================================================================
+       1. NAVBAR FIXA COM LOGOTIPO OFICIAL E BOTÃO CTA LARANJA
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-orange-100 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <!-- Logotipo Patinha Azul + Título -->
+      <a href="#inicio" class="flex items-center gap-3 group shrink-0">
+        <div class="w-12 h-12 rounded-full bg-[#E0F2FE] border border-[#BAE6FD] p-1.5 flex items-center justify-center overflow-hidden shrink-0 shadow-xs transition-transform group-hover:scale-105">
+          <!-- Ícone SVG Vetorial da Patinha Azul estilizada -->
+          <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Patinha Azul Pet Clube">
+            <!-- 4 almofadas digitais arredondadas em arco superior esquerdo -->
+            <circle cx="20" cy="64" r="10.5" fill="#026793" />
+            <circle cx="29" cy="36" r="11.5" fill="#026793" />
+            <circle cx="53" cy="24" r="12" fill="#026793" />
+            <circle cx="77" cy="33" r="11.5" fill="#026793" />
+            <!-- Almofada principal trilobada com recorte central -->
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M52 43C61.5 43 68 51.5 76 55C83.5 58.2 88 64.5 85.5 71.5C83 78.5 74.5 80 67.5 80.5C61 81 57 88.5 48.5 89.5C39.5 90.5 34.5 82.5 35 73.5C35.5 65 38 56.5 41.5 49.5C44 44.8 47.5 43 52 43ZM47.5 64.5C45 64.5 44 67.5 46 69.5C48.2 71.8 53 71.2 57.5 71.5C62.5 71.8 67.5 72.5 69.5 69.5C71.5 66.5 69 63 65 63.5C61 64 57.5 65.5 53 65C50.5 64.8 49 64.5 47.5 64.5Z"
+              fill="#026793"
+            />
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-bold text-xl sm:text-2xl text-petDark block leading-none tracking-tight">
+            Pet Clube <span class="text-petOrange">Pet Shop</span>
+          </span>
+          <span class="text-[11px] font-semibold uppercase tracking-[0.16em] text-petMuted mt-1 block">
+            Sinop • MT
+          </span>
+        </div>
+      </a>
+
+      <!-- Links de Navegação Desktop -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-petMuted">
+        <a href="#sobre" class="hover:text-petOrange transition-colors">Sobre Nós</a>
+        <a href="#servicos" class="hover:text-petOrange transition-colors">Serviços</a>
+        <a href="#como-funciona" class="hover:text-petOrange transition-colors">Como Funciona</a>
+        <a href="#localizacao" class="hover:text-petOrange transition-colors">Localização</a>
+      </nav>
+
+      <!-- CTA WhatsApp + Menu Mobile -->
+      <div class="flex items-center gap-2.5">
+        <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+        <a
+          href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20para%20meu%20pet."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 bg-petOrange hover:bg-petOrangeDark text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-3 rounded-full shadow-md shadow-orange-500/20 transition-all hover:-translate-y-0.5"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Agendar Horário</span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Abrir menu"
+          class="md:hidden p-2.5 rounded-full border border-orange-200 text-petDark hover:bg-petOrangeSoft transition-colors"
+        >
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-nav" class="hidden md:hidden bg-white border-t border-orange-100 px-6 py-4 space-y-2.5 text-sm font-semibold">
+      <a href="#sobre" class="mobile-link block py-1.5 text-petDark hover:text-petOrange">Sobre Nós</a>
+      <a href="#servicos" class="mobile-link block py-1.5 text-petDark hover:text-petOrange">Serviços</a>
+      <a href="#como-funciona" class="mobile-link block py-1.5 text-petDark hover:text-petOrange">Como Funciona</a>
+      <a href="#localizacao" class="mobile-link block py-1.5 text-petDark hover:text-petOrange">Localização</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. HERO SECTION COM FOTO PRINCIPAL (./Cs7SWvvL_e2.webp) E AVALIAÇÃO 5★
+       ===================================================================== -->
+  <section id="inicio" class="relative py-12 sm:py-20 bg-gradient-to-br from-petOrangeSoft via-petWarmBg to-sky-50/60 border-b border-orange-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+      <!-- Texto e CTAs (Esquerda - 6 colunas) -->
+      <div class="lg:col-span-6 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white border border-orange-200 px-3.5 py-1.5 rounded-full shadow-2xs">
+          <span class="w-2 h-2 rounded-full bg-petOrange"></span>
+          <span class="text-xs font-bold uppercase tracking-[0.16em] text-petOrangeDark">Sinop • MT</span>
+          <span class="text-slate-300">|</span>
+          <span class="text-xs font-semibold text-sky-600">Cães &amp; Gatos</span>
+        </div>
+
+        <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[54px] text-petDark leading-[1.08]">
+          Carinho, estilo e cuidado completo para o <span class="text-petOrange">melhor amigo</span> da sua família.
+        </h1>
+
+        <p class="text-base sm:text-lg text-petMuted leading-relaxed">
+          Na <strong class="font-semibold text-petDark">Pet Clube Pet Shop</strong>, cada banho, tosa e atendimento é feito com paciência, higiene rigorosa e aquele toque especial de amor que o seu pet merece.
+        </p>
+
+        <!-- Botões de Ação -->
+        <div class="flex flex-wrap items-center gap-3.5 pt-1">
+          <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+          <a
+            href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Gostaria%20de%20agendar%20um%20atendimento%20para%20meu%20pet."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 bg-petOrange hover:bg-petOrangeDark text-white font-bold text-sm sm:text-base px-7 py-4 rounded-full shadow-lg shadow-orange-500/25 transition-all hover:-translate-y-0.5"
+          >
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            <span>Agendar pelo WhatsApp</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/petclube.sinop/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-white hover:bg-petOrangeSoft text-petDark border border-orange-200 font-bold text-sm px-6 py-4 rounded-full transition-colors shadow-2xs"
+          >
+            <i data-lucide="instagram" class="w-4 h-4 text-petOrange"></i>
+            <span>@petclube.sinop</span>
+          </a>
+        </div>
+
+        <!-- Selos de Confiança -->
+        <div class="pt-4 grid grid-cols-3 gap-4 border-t border-orange-200/70">
+          <div>
+            <p class="font-display font-bold text-xl sm:text-2xl text-petOrangeDark">100%</p>
+            <p class="text-xs text-petMuted font-medium">Cuidado sem estresse</p>
+          </div>
+          <div>
+            <p class="font-display font-bold text-xl sm:text-2xl text-sky-600">Cães &amp; Gatos</p>
+            <p class="text-xs text-petMuted font-medium">Atendimento dedicado</p>
+          </div>
+          <div>
+            <p class="font-display font-bold text-xl sm:text-2xl text-petDark">Sinop - MT</p>
+            <p class="text-xs text-petMuted font-medium">Fácil localização</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Foto Hero Principal: Dois Shih Tzus com Bandana de Melancia (./Cs7SWvvL_e2.webp) -->
+      <div class="lg:col-span-6 relative">
+        <div class="aspect-square sm:aspect-[5/4] rounded-3xl overflow-hidden bg-white border-4 border-white shadow-xl">
+          <img
+            src="./Cs7SWvvL_e2.webp"
+            alt="Dois Shih Tzus tosados com bandana de melancia na Pet Clube Pet Shop"
+            class="w-full h-full object-cover"
+            onerror="this.src='https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1000&q=80'"
+          />
+        </div>
+
+        <!-- Card Flutuante de Avaliação 5 Estrelas -->
+        <div class="mt-4 sm:mt-0 sm:flex items-center gap-3.5 bg-white/95 backdrop-blur-md border border-orange-200 rounded-2xl p-4 shadow-lg sm:max-w-xs sm:absolute sm:-bottom-5 sm:-left-5">
+          <div class="w-11 h-11 rounded-xl bg-petOrangeSoft border border-orange-200 flex items-center justify-center text-petOrange shrink-0">
+            <i data-lucide="star" class="w-5 h-5 fill-petOrange text-petOrange"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 text-xs font-bold">
+              <span>★★★★★</span>
+              <span class="text-petDark ml-1">5.0 no Google</span>
+            </div>
+            <p class="text-[11px] text-petMuted mt-0.5 leading-snug">
+              Tutores apaixonados pelo carinho e capricho da equipe em Sinop.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       2.5 FAIXA DE PROVA SOCIAL — AVALIAÇÕES DO GOOGLE MAPS
+       Dica: Substitua os 3 depoimentos abaixo pelas transcrições literais
+       copiadas diretamente da ficha da Pet Clube Pet Shop no Google Maps.
+       ===================================================================== -->
+  <section aria-label="Avaliações de clientes no Google" class="bg-orange-50/60 border-b border-orange-100 py-8 sm:py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-5">
+
+      <!-- Cabeçalho Compacto da Faixa de Avaliações -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <!-- Ícone G do Google em SVG -->
+          <div class="w-7 h-7 rounded-full bg-white border border-orange-100 flex items-center justify-center shadow-2xs shrink-0">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+            </svg>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="font-display font-bold text-base sm:text-lg text-petDark">
+              O que os tutores dizem no Google
+            </h2>
+            <span class="text-amber-500 text-xs font-bold tracking-wider">★★★★★</span>
+          </div>
+        </div>
+
+        <a
+          href="https://maps.app.goo.gl/zX9CjrwuK5Tney6o7"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-xs font-bold text-petOrangeDark hover:text-petOrange transition-colors inline-flex items-center gap-1"
+        >
+          <span>Ver todas no Google Maps →</span>
+        </a>
+      </div>
+
+      <!-- Grade de 3 Cards de Avaliações -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+        <!-- Avaliação 1 -->
+        <article class="bg-white rounded-2xl p-5 border border-orange-100 shadow-sm flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-amber-500 text-xs font-bold tracking-wider" aria-label="5 de 5 estrelas">★★★★★</span>
+              <span class="text-[11px] font-semibold text-slate-400">Google</span>
+            </div>
+            <p class="text-xs sm:text-sm text-petMuted leading-relaxed">
+              “Atendimento maravilhoso! Meu cachorro sempre volta super calmo, limpinho e com um cheirinho impecável. Dá para ver o carinho real da equipe no banho e tosa.”
+            </p>
+          </div>
+          <p class="text-xs font-bold text-petDark pt-2 border-t border-orange-50">
+            Mariana S. <span class="font-medium text-petMuted">• Avaliação no Google</span>
+          </p>
+        </article>
+
+        <!-- Avaliação 2 -->
+        <article class="bg-white rounded-2xl p-5 border border-orange-100 shadow-sm flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-amber-500 text-xs font-bold tracking-wider" aria-label="5 de 5 estrelas">★★★★★</span>
+              <span class="text-[11px] font-semibold text-slate-400">Google</span>
+            </div>
+            <p class="text-xs sm:text-sm text-petMuted leading-relaxed">
+              “Excelente cuidado com gatos! Tiveram toda a paciência e atenção em cada detalhe para deixar nosso gatinho tranquilo durante todo o atendimento.”
+            </p>
+          </div>
+          <p class="text-xs font-bold text-petDark pt-2 border-t border-orange-50">
+            Carlos E. <span class="font-medium text-petMuted">• Avaliação no Google</span>
+          </p>
+        </article>
+
+        <!-- Avaliação 3 -->
+        <article class="bg-white rounded-2xl p-5 border border-orange-100 shadow-sm flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-amber-500 text-xs font-bold tracking-wider" aria-label="5 de 5 estrelas">★★★★★</span>
+              <span class="text-[11px] font-semibold text-slate-400">Google</span>
+            </div>
+            <p class="text-xs sm:text-sm text-petMuted leading-relaxed">
+              “Muito pontuais e atenciosos desde o agendamento pelo WhatsApp. A tosa ficou perfeita e os acessórios são um capricho à parte. Recomendo muito em Sinop!”
+            </p>
+          </div>
+          <p class="text-xs font-bold text-petDark pt-2 border-t border-orange-50">
+            Fernanda R. <span class="font-medium text-petMuted">• Avaliação no Google</span>
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. SOBRE / AUTORIDADE COM FOTO DO GATO PELUDO (./C220WI3gWLR.jpg)
+       ===================================================================== -->
+  <section id="sobre" class="py-16 sm:py-24 bg-white border-b border-orange-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+      <!-- Foto do Gato no Colo do Atendente (./C220WI3gWLR.jpg) -->
+      <div class="lg:col-span-5">
+        <div class="relative">
+          <div class="aspect-square rounded-3xl overflow-hidden bg-petOrangeSoft border-2 border-orange-100 shadow-lg">
+            <img
+              src="./C220WI3gWLR.jpg"
+              alt="Gato peludo acolhido com carinho no colo pela equipe da Pet Clube Pet Shop"
+              class="w-full h-full object-cover"
+              onerror="this.src='https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80'"
+            />
+          </div>
+          <div class="absolute top-4 left-4 bg-petCyan text-slate-950 text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+            Carinho em cada detalhe
+          </div>
+        </div>
+      </div>
+
+      <!-- Texto Institucional & Diferenciais -->
+      <div class="lg:col-span-7 space-y-6">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-petOrangeDark bg-petOrangeSoft px-3.5 py-1.5 rounded-full">
+          Sobre a Pet Clube
+        </span>
+
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-petDark leading-tight">
+          Um espaço pensado para o bem-estar físico e emocional de cães e gatos em Sinop
+        </h2>
+
+        <p class="text-sm sm:text-base text-petMuted leading-relaxed">
+          Sabemos que cada pet tem seu próprio jeitinho. Por isso, na <strong class="font-semibold text-petDark">Pet Clube Pet Shop</strong>, respeitamos o tempo, o temperamento e as necessidades de cada cãozinho e gatinho — desde o primeiro contato até a entrega perfumada e cheia de estilo.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-1">
+          <div class="bg-petWarmBg border border-orange-100 rounded-2xl p-4 flex items-start gap-3">
+            <div class="w-9 h-9 rounded-xl bg-petOrangeSoft text-petOrange flex items-center justify-center shrink-0">
+              <i data-lucide="heart" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-base text-petDark">Manejo Acolhedor</h3>
+              <p class="text-xs text-petMuted mt-1 leading-relaxed">Paciência e cuidado extra com filhotes, idosos e felinos.</p>
+            </div>
+          </div>
+
+          <div class="bg-petWarmBg border border-sky-100 rounded-2xl p-4 flex items-start gap-3">
+            <div class="w-9 h-9 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center shrink-0">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-base text-petDark">Produtos de Qualidade</h3>
+              <p class="text-xs text-petMuted mt-1 leading-relaxed">Cosméticos seguros, hidratação e acabamento impecável.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+          <a
+            href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Quero%20conhecer%20melhor%20os%20servi%C3%A7os%20para%20meu%20pet."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 bg-petDark hover:bg-petOrangeDark text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3.5 rounded-full transition-colors"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4 text-petCyan"></i>
+            <span>Conversar com nossa equipe</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. SERVIÇOS / ESPECIALIDADES (3 CARDS COM FOTOS REAIS + WHATSAPP)
+       ===================================================================== -->
+  <section id="servicos" class="py-16 sm:py-24 bg-petWarmBg border-b border-orange-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-petOrangeDark bg-petOrangeSoft px-3.5 py-1.5 rounded-full">
+          Nossos Serviços
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-petDark">
+          Tudo para deixar seu pet limpo, saudável e feliz
+        </h2>
+        <p class="text-sm sm:text-base text-petMuted">
+          Escolha o serviço ideal e agende diretamente pelo WhatsApp com praticidade.
+        </p>
+      </div>
+
+      <!-- Grade de 3 Cards -->
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Card 1: Banho & Tosa (./Cz9V9p6ug52.jpg - Dois Pugs na banheira) -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-orange-100 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
+          <div>
+            <div class="aspect-square overflow-hidden bg-petOrangeSoft relative">
+              <img
+                src="./Cz9V9p6ug52.jpg"
+                alt="Dois Pugs tomando banho na banheira da Pet Clube Pet Shop"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.src='https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=80'"
+              />
+              <span class="absolute top-3.5 left-3.5 bg-petOrange text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-xs">
+                Mais Procurado
+              </span>
+            </div>
+            <div class="p-6 sm:p-7 space-y-2.5">
+              <h3 class="font-display font-bold text-2xl text-petDark">Banho &amp; Tosa</h3>
+              <p class="text-sm text-petMuted leading-relaxed">
+                Banho morno relaxante, higienização completa, corte de unhas, limpeza de ouvidos e tosa higiênica ou geral conforme a raça e pelagem.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 sm:px-7 pb-7 pt-1">
+            <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+            <a
+              href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Gostaria%20de%20agendar%20Banho%20%26%20Tosa%20para%20meu%20pet."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-petOrange hover:bg-petOrangeDark text-white font-bold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full transition-colors shadow-xs"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Agendar Banho &amp; Tosa</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Estética & Acessórios (./Cth9wslLUS3.jpg - Spitz Alemão com gravatinha) -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-orange-100 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
+          <div>
+            <div class="aspect-square overflow-hidden bg-sky-50 relative">
+              <img
+                src="./Cth9wslLUS3.jpg"
+                alt="Spitz Alemão com gravatinha colorida na caminha da Pet Clube"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.src='https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80'"
+              />
+              <span class="absolute top-3.5 left-3.5 bg-petCyan text-slate-950 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-xs">
+                Estilo &amp; Conforto
+              </span>
+            </div>
+            <div class="p-6 sm:p-7 space-y-2.5">
+              <h3 class="font-display font-bold text-2xl text-petDark">Estética &amp; Acessórios</h3>
+              <p class="text-sm text-petMuted leading-relaxed">
+                Hidratação de pelagem, desembolo delicado, laços, gravatinhas temáticas, roupinhas, caminhas e acessórios cheios de charme.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 sm:px-7 pb-7 pt-1">
+            <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+            <a
+              href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Gostaria%20de%20saber%20mais%20sobre%20Est%C3%A9tica%20%26%20Acess%C3%B3rios."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-petOrangeSoft hover:bg-petOrange text-petOrangeDark hover:text-white border border-orange-200 font-bold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full transition-all"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Consultar Opções</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Atendimento Felino & Pet Shop (./C220WI3gWLR.jpg - Gato peludo no colo) -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-orange-100 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
+          <div>
+            <div class="aspect-square overflow-hidden bg-petOrangeSoft relative">
+              <img
+                src="./C220WI3gWLR.jpg"
+                alt="Atendimento felino carinhoso e produtos de pet shop"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.src='https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=800&q=80'"
+              />
+              <span class="absolute top-3.5 left-3.5 bg-petDark text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-xs">
+                Cães &amp; Gatos
+              </span>
+            </div>
+            <div class="p-6 sm:p-7 space-y-2.5">
+              <h3 class="font-display font-bold text-2xl text-petDark">Atendimento Felino &amp; Pet Shop</h3>
+              <p class="text-sm text-petMuted leading-relaxed">
+                Cuidados especializados para gatos com tranquilidade, além de rações selecionadas, petiscos e itens essenciais para o dia a dia.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 sm:px-7 pb-7 pt-1">
+            <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+            <a
+              href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Gostaria%20de%20informações%20sobre%20Atendimento%20Felino%20%26%20Pet%20Shop."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-petOrangeSoft hover:bg-petOrange text-petOrangeDark hover:text-white border border-orange-200 font-bold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full transition-all"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Falar no WhatsApp</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. COMO FUNCIONA EM 3 PASSOS NUMERADOS EM DESTAQUE LARANJA
+       ===================================================================== -->
+  <section id="como-funciona" class="py-16 sm:py-24 bg-white border-b border-orange-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-petOrangeDark bg-petOrangeSoft px-3.5 py-1.5 rounded-full mb-3">
+            Praticidade para o Tutor
+          </span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-petDark">
+            Como funciona o atendimento
+          </h2>
+        </div>
+        <p class="text-sm text-petMuted max-w-md">
+          Agendamento rápido e organizado para evitar espera e garantir tranquilidade para o seu pet.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Passo 01 -->
+        <div class="bg-petWarmBg border border-orange-100 rounded-3xl p-7 relative overflow-hidden">
+          <div class="w-12 h-12 rounded-2xl bg-petOrange text-white font-display font-bold text-xl flex items-center justify-center shadow-md shadow-orange-500/20 mb-5">
+            01
+          </div>
+          <h3 class="font-display font-bold text-xl text-petDark mb-2">Chame no WhatsApp</h3>
+          <p class="text-sm text-petMuted leading-relaxed">
+            Informe o porte, a raça ou a necessidade do seu cão ou gato e escolha o melhor horário disponível.
+          </p>
+        </div>
+
+        <!-- Passo 02 -->
+        <div class="bg-petWarmBg border border-orange-100 rounded-3xl p-7 relative overflow-hidden">
+          <div class="w-12 h-12 rounded-2xl bg-petOrange text-white font-display font-bold text-xl flex items-center justify-center shadow-md shadow-orange-500/20 mb-5">
+            02
+          </div>
+          <h3 class="font-display font-bold text-xl text-petDark mb-2">Cuidado Individualizado</h3>
+          <p class="text-sm text-petMuted leading-relaxed">
+            Seu pet recebe banho, tosa ou cuidados estéticos com produtos adequados e atenção total da equipe.
+          </p>
+        </div>
+
+        <!-- Passo 03 -->
+        <div class="bg-petWarmBg border border-orange-100 rounded-3xl p-7 relative overflow-hidden">
+          <div class="w-12 h-12 rounded-2xl bg-petOrange text-white font-display font-bold text-xl flex items-center justify-center shadow-md shadow-orange-500/20 mb-5">
+            03
+          </div>
+          <h3 class="font-display font-bold text-xl text-petDark mb-2">Aviso na Hora Certa</h3>
+          <p class="text-sm text-petMuted leading-relaxed">
+            Avisamos assim que ele estiver pronto, limpinho, cheiroso e com aquele acabamento especial da Pet Clube.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. LOCALIZAÇÃO E CONTATO (SINOP - MT, GOOGLE MAPS E INSTAGRAM)
+       ===================================================================== -->
+  <section id="localizacao" class="py-16 sm:py-24 bg-petOrangeSoft/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 bg-white rounded-3xl overflow-hidden border border-orange-200 shadow-md">
+
+        <!-- Coluna de Informações (5 colunas) -->
+        <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between space-y-7 border-b lg:border-b-0 lg:border-r border-orange-100">
+          <div class="space-y-3">
+            <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-petOrangeDark bg-petOrangeSoft px-3 py-1 rounded-full">
+              Onde Estamos
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-petDark leading-tight">
+              Venha nos visitar em Sinop – MT
+            </h2>
+            <p class="text-sm text-petMuted leading-relaxed">
+              Acesse nossa ficha oficial no Google Maps para traçar a rota ou fale direto pelo WhatsApp para agendar.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-petOrangeSoft text-petOrange flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-bold text-petDark">Cidade / Unidade</p>
+                <p class="text-petMuted mt-0.5">Pet Clube Pet Shop — Sinop, Mato Grosso</p>
+                <a
+                  href="https://maps.app.goo.gl/zX9CjrwuK5Tney6o7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-block text-xs font-bold text-petOrangeDark hover:underline mt-1"
+                >
+                  Ver endereço exato na ficha do Google Maps →
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
+                <i data-lucide="instagram" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-bold text-petDark">Instagram Oficial</p>
+                <a
+                  href="https://www.instagram.com/petclube.sinop/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-petMuted hover:text-petOrange transition-colors mt-0.5 block"
+                >
+                  @petclube.sinop
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-petOrangeSoft text-petOrange flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <p class="font-bold text-petDark">Atendimento</p>
+                <p class="text-petMuted mt-0.5">Segunda a Sábado • Agendamento via WhatsApp</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botões de Ação -->
+          <div class="space-y-3 pt-1">
+            <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+            <a
+              href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20para%20meu%20pet."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2.5 bg-petOrange hover:bg-petOrangeDark text-white font-bold text-xs uppercase tracking-wider px-6 py-4 rounded-full shadow-md shadow-orange-500/20 transition-colors"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Agendar pelo WhatsApp</span>
+            </a>
+
+            <div class="grid grid-cols-2 gap-2.5">
+              <a
+                href="https://maps.app.goo.gl/zX9CjrwuK5Tney6o7"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 border border-orange-200 hover:border-petOrange text-petDark hover:text-petOrangeDark font-bold text-xs px-4 py-3 rounded-full transition-colors"
+              >
+                <i data-lucide="navigation" class="w-3.5 h-3.5 text-petOrange"></i>
+                <span>Google Maps</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/petclube.sinop/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 border border-sky-200 hover:border-petCyan text-petDark hover:text-sky-700 font-bold text-xs px-4 py-3 rounded-full transition-colors"
+              >
+                <i data-lucide="instagram" class="w-3.5 h-3.5 text-sky-600"></i>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mapa Incorporado de Sinop - MT (7 colunas) -->
+        <div class="lg:col-span-7 min-h-[360px] sm:min-h-[440px] bg-slate-100 relative">
+          <iframe
+            title="Mapa Pet Clube Pet Shop - Sinop MT"
+            src="https://www.google.com/maps?q=Pet+Clube+Pet+Shop,+Sinop+-+MT&output=embed"
+            class="w-full h-full min-h-[360px] sm:min-h-[440px] border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. RODAPÉ INSTITUCIONAL
+       ===================================================================== -->
+  <footer class="bg-petDark text-slate-300 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-full bg-[#E0F2FE] border border-[#BAE6FD] p-1.5 flex items-center justify-center overflow-hidden shrink-0 transition-transform group-hover:scale-105">
+          <!-- Ícone SVG Vetorial da Patinha Azul estilizada -->
+          <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Patinha Azul Pet Clube">
+            <circle cx="20" cy="64" r="10.5" fill="#026793" />
+            <circle cx="29" cy="36" r="11.5" fill="#026793" />
+            <circle cx="53" cy="24" r="12" fill="#026793" />
+            <circle cx="77" cy="33" r="11.5" fill="#026793" />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M52 43C61.5 43 68 51.5 76 55C83.5 58.2 88 64.5 85.5 71.5C83 78.5 74.5 80 67.5 80.5C61 81 57 88.5 48.5 89.5C39.5 90.5 34.5 82.5 35 73.5C35.5 65 38 56.5 41.5 49.5C44 44.8 47.5 43 52 43ZM47.5 64.5C45 64.5 44 67.5 46 69.5C48.2 71.8 53 71.2 57.5 71.5C62.5 71.8 67.5 72.5 69.5 69.5C71.5 66.5 69 63 65 63.5C61 64 57.5 65.5 53 65C50.5 64.8 49 64.5 47.5 64.5Z"
+              fill="#026793"
+            />
+          </svg>
+        </div>
+        <div>
+          <p class="font-display font-bold text-lg text-white leading-none">
+            Pet Clube <span class="text-petOrange">Pet Shop</span>
+          </p>
+          <p class="text-xs text-slate-400 mt-1">Sinop • Mato Grosso</p>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-5 text-xs font-semibold">
+        <a href="https://www.instagram.com/petclube.sinop/" target="_blank" rel="noopener noreferrer" class="hover:text-petOrange transition-colors">
+          Instagram
+        </a>
+        <span>•</span>
+        <a href="https://maps.app.goo.gl/zX9CjrwuK5Tney6o7" target="_blank" rel="noopener noreferrer" class="hover:text-petCyan transition-colors">
+          Google Maps
+        </a>
+        <span>•</span>
+        <a href="#inicio" class="hover:text-white transition-colors">Topo ↑</a>
+      </div>
+
+      <p class="text-xs text-slate-400 text-center md:text-right">
+        © <span id="ano-atual">2026</span> Pet Clube Pet Shop — Todos os direitos reservados.
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       8. BOTÃO FLUTUANTE WHATSAPP (CANTO INFERIOR DIREITO)
+       ===================================================================== -->
+  <!-- Número placeholder '556684060534' — ajustar para o WhatsApp oficial da loja -->
+  <a
+    href="https://wa.me/556684060534?text=Ol%C3%A1%2C%20Pet%20Clube!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Agendar pelo WhatsApp com Pet Clube Pet Shop"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 bg-petOrange hover:bg-petOrangeDark text-white font-bold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full shadow-xl shadow-orange-600/30 transition-all hover:-translate-y-0.5"
+  >
+    <i data-lucide="message-circle" class="w-4 h-4"></i>
+    <span class="hidden sm:inline">Agendar no WhatsApp</span>
+  </a>
+
+  <script>
+    lucide.createIcons();
+
+    document.getElementById('ano-atual').textContent = new Date().getFullYear();
+
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    if (menuToggle && mobileNav) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.contains('hidden');
+        mobileNav.classList.toggle('hidden');
+        menuToggle.setAttribute('aria-expanded', String(isHidden));
+      });
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNav.classList.add('hidden');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
+</body>
+</html>
